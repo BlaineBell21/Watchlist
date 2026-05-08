@@ -1,0 +1,29 @@
+i am making a watchlist app that will be able to store all the movies, tv shows, and animes i want to watch
+i will be able to add tv shows, animes, and movies to my watch list
+i will be able to remove or mark items as watched
+favorite things that were watched
+set things are high priority to watch
+
+-----------
+nouns
+-----------
+movie
+tv show
+anime
+genre
+run time
+name
+release year
+
+-----------
+verbs/actions
+-----------
+add to watchlist
+remove from watchlist
+mark as watched
+mark as watching
+browse watchlist
+like/dislike
+favorite
+set as priority
+organize
